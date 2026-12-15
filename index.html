@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محاكاة المدرسة ١١٥ الثانوية</title>
+<meta name="claude:search" content="تمرين مكتبي تفاعلي لانقطاع الكهرباء في مدرسة ثانوية من ثلاثة أدوار، مرتب في ثماني خطوات. فيه شرائح عرض، وقصة السيناريو، وتدريب فردي لكل دور مع نماذج إجابات، ورسائل جاهزة للقاء عبر واتساب، ولوحة للمنسقة، وقائمة تجهيزات، وتقارير ختامية. صفحة عربية بخط ثمانية وألوان لافتة المخرج الخضراء.">
+<style>
+@font-face{font-family:Thmanyah;font-weight:400;font-display:swap;src:url(fonts/thmanyah-sans-Regular.woff2) format("woff2")}
+@font-face{font-family:Thmanyah;font-weight:500;font-display:swap;src:url(fonts/thmanyah-sans-Medium.woff2) format("woff2")}
+@font-face{font-family:Thmanyah;font-weight:700;font-display:swap;src:url(fonts/thmanyah-sans-Bold.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#f7faf8,#0c1411);--card:light-dark(#fff,#131d18);--ink:light-dark(#14201a,#edf3ef);--mute:light-dark(#53625a,#a3b3aa);--g:light-dark(#00843d,#22b363);--gd:light-dark(#0b3d26,#0a2a1b);--r:light-dark(#c9211a,#ff6258);--soft:light-dark(#eaf3ee,#182620);--line:light-dark(#d9e4de,#26352d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 Thmanyah,"IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.3;margin:0 0 .4em;font-weight:700}h2{font-size:clamp(26px,4.4vw,36px)}h3{font-size:20px}
+p{margin:0 0 .8em}ol{list-style:arabic-indic}.w{max-width:1000px;margin:auto;padding-inline:18px}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+button{min-height:46px;padding:0 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-weight:500}
+button.p{background:var(--g);border-color:var(--g);color:#fff}button.x{border-color:var(--r);color:var(--r)}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible,video:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+textarea,input{width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--card);padding:10px 14px;line-height:1.7}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.muted{color:var(--mute);font-size:15px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sb{justify-content:space-between}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--gd);color:#fff}
+header .w{padding-block:14px;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;align-items:center}
+header a{color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+header span{font-size:14px;opacity:.85}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;padding-block:8px;scrollbar-width:none}
+nav a{flex:none;display:flex;gap:7px;align-items:center;color:var(--ink);text-decoration:none;padding:7px 12px;border-radius:10px;font-size:15px;font-weight:500;white-space:nowrap}
+nav a b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--g);font-size:13px}
+nav a[aria-current=page]{background:var(--g);color:#fff}nav a[aria-current=page] b{background:#fff}
+</style>
+<header><div class="w"><a href="#home">المدرسة ١١٥ الثانوية</a><span>إدارة تعليم الرياض • الأمن والسلامة • تمرين مكتبي دون تنفيذ فعلي</span></div></header>
+<nav aria-label="خطوات التمرين"><div class="w scroll" id="nav"></div></nav>
+
+<style>
+.view{padding-block:30px 10px}
+.step{color:var(--g);font-weight:700;font-size:15px;margin-bottom:4px}
+.lead{font-size:18px;color:var(--mute);max-width:62ch;margin-bottom:22px}
+.next{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.steps{display:grid;gap:10px;counter-reset:s}
+.steps a{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.steps a:hover{border-color:var(--g)}
+.exnote{background:light-dark(#fff6d6,#2e2814);border:1px solid light-dark(#e8d48a,#5a4d22);border-radius:12px;padding:12px 16px;margin-bottom:18px;font-size:16px}
+.ex{display:inline-block;background:light-dark(#fff1c2,#3a3318);color:light-dark(#6b5300,#f0d98a);border-radius:999px;padding:0 10px;font-size:13px;font-weight:700;margin-inline-start:6px;vertical-align:middle}
+.steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font-size:19px}
+.steps strong{display:block;font-size:18px}.steps span{color:var(--mute);font-size:15px;line-height:1.5}
+.steps em{font-style:normal;color:var(--mute);font-size:14px;white-space:nowrap}
+.hero{background:var(--gd);color:#fff;border-radius:20px;padding:28px;margin-bottom:22px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center}
+.hero h1{font-size:clamp(32px,5.5vw,48px);line-height:1.15}.hero p{opacity:.9;font-size:18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.facts span{background:rgba(255,255,255,.12);border-radius:999px;padding:4px 14px;font-size:15px}
+.hero svg{width:100%;height:auto}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:320px}}
+</style>
+<main>
+<section id="v-home" class="view w">
+<div class="hero">
+<div><h1>عندما تنقطع الكهرباء</h1><p>تمرين انقطاع الكهرباء والإخلاء للأدوار الثلاثة. امشي على الخطوات بالترتيب من الأولى إلى الثامنة.</p>
+<div class="facts"><span>٣ أدوار</span><span>٦ مستجدات</span><span>نحو ٣٠ دقيقة</span><span>دون تنفيذ فعلي</span></div></div>
+<svg viewBox="-70 0 630 360" role="img" aria-label="مبنى المدرسة بثلاثة أدوار والإنارة مطفأة">
+<rect x="40" y="30" width="480" height="300" rx="6" fill="#0f2018" stroke="#3a6150" stroke-width="3"/>
+<g fill="#1d3329"><rect x="70" y="52" width="50" height="58" rx="4"/><rect x="142" y="52" width="50" height="58" rx="4"/><rect x="214" y="52" width="50" height="58" rx="4"/><rect x="296" y="52" width="50" height="58" rx="4"/><rect x="368" y="52" width="50" height="58" rx="4"/><rect x="440" y="52" width="50" height="58" rx="4"/>
+<rect x="70" y="144" width="50" height="58" rx="4"/><rect x="142" y="144" width="50" height="58" rx="4"/><rect x="214" y="144" width="50" height="58" rx="4"/><rect x="296" y="144" width="50" height="58" rx="4"/><rect x="368" y="144" width="50" height="58" rx="4"/><rect x="440" y="144" width="50" height="58" rx="4"/>
+<rect x="70" y="236" width="50" height="58" rx="4"/><rect x="142" y="236" width="50" height="58" rx="4"/><rect x="368" y="236" width="50" height="58" rx="4"/><rect x="440" y="236" width="50" height="58" rx="4"/></g>
+<rect x="250" y="252" width="60" height="78" fill="#24392f"/><rect x="240" y="226" width="80" height="22" rx="4" fill="#00a651"/><text x="280" y="243" text-anchor="middle" font-size="15" fill="#fff" font-weight="700" font-family="Thmanyah">مخرج</text>
+<path d="M150 290 l-40 40 h80z" fill="#fff6cf" opacity=".35"/><circle cx="150" cy="290" r="7" fill="#fff6cf"/>
+<g font-family="Thmanyah" font-size="15" fill="#cfe3d8"><text x="30" y="86" text-anchor="end" font-size="20">الثاني</text><text x="30" y="178" text-anchor="end" font-size="20">الأول</text><text x="30" y="270" text-anchor="end" font-size="20">الأرضي</text></g>
+<rect x="0" y="330" width="560" height="8" fill="#3a6150"/></svg>
+</div>
+<style>
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;line-height:1.35}
+.kpi b{display:block;font-size:clamp(28px,6vw,40px);color:var(--g)}
+.kpi span{font-size:14px;color:var(--mute)}
+.last{background:var(--card);border:1px solid var(--line);border-inline-start:6px solid var(--g);border-radius:14px;padding:14px 18px;margin-bottom:18px}
+.last p{margin:0}
+</style>
+<h2>بيانات المدرسة</h2>
+<div class="kpi"><div><b>٤١٩</b><span>طالبة</span></div><div><b>٦١</b><span>طالبة من التربية الخاصة</span></div><div><b>٤٨</b><span>من الهيئة التعليمية والإدارية</span></div></div>
+<p class="exnote"><b>تفاصيل المكان أمثلة:</b> أسماء الفصول والدرج والمخارج والغرف وتوزيع الطالبات على الأدوار أمثلة توضيحية، وتُعدَّل على خطة الإخلاء المعتمدة في المدرسة.</p>
+<h2>خطوات التمرين</h2>
+<div class="steps" id="steps"></div>
+</section>
+
+<!-- ١ العرض -->
+<style>
+.deck{border-radius:16px;overflow:hidden;background:#0c1d16}
+.deck:fullscreen{display:grid;place-items:center;border-radius:0}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;width:100%}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;scroll-snap-align:center;display:block}
+.ctl{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.ctl span{min-width:90px;text-align:center;font-weight:700;color:var(--g)}
+.cap{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-top:12px;font-size:17px}
+</style>
+<section id="v-video" class="view w vid" hidden>
+<div class="step">الخطوة ١ من ٨</div><h2>شرائح العرض</h2>
+<p class="lead">١٤ شريحة تشرح الفرضية: الأهداف، والمخاطر، وأول دقيقتين، وقرار الإخلاء، ومسار كل دور، ونقطة التجمع. اسحبي أو استخدمي الأزرار للتنقل، واعرضيها بملء الشاشة في الاجتماع.</p>
+<div class="deck" id="deck" tabindex="0" aria-roledescription="عرض شرائح" aria-label="شرائح العرض">
+<div class="track" id="track"></div>
+</div>
+<div class="ctl"><button id="dPrev" aria-label="الشريحة السابقة">السابقة</button><span id="dCount" aria-live="polite"></span><button class="p" id="dNext" aria-label="الشريحة التالية">التالية</button><button id="dFull">ملء الشاشة</button></div>
+<p class="cap" id="dCap"></p>
+<div class="row" style="margin-top:6px"><button id="copyNar">نسخ نص العرض كاملاً</button></div>
+<div class="card" style="margin-top:18px"><h3>بعد العرض، ناقشن ثلاث نقاط</h3>
+<ol style="margin:0;padding-inline-start:1.3em"><li>متى يكون البقاء في الفصل أسلم، ومتى نخلي؟</li><li>كيف نتأكد أن المسار آمن ومضاء قبل ما نوجه الطالبات له؟</li><li>كيف تتبادل مسؤولات الأدوار الثلاثة المعلومات في الوقت نفسه؟</li></ol></div>
+<div class="next" data-n="video"></div>
+</section>
+
+<!-- ٢ السيناريو -->
+<style>
+.story p{font-size:18px;max-width:66ch}
+.tl{display:grid;gap:8px;margin-block:20px}
+.tl div{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:center}
+.tl span{font-weight:700;color:var(--g);font-variant-numeric:tabular-nums}
+.tl i{display:block;font-style:normal;background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--g);border-radius:10px;padding:8px 14px}
+.tl i.hot{border-inline-start-color:var(--r)}
+</style>
+<section id="v-scenario" class="view w story" hidden>
+<div class="step">الخطوة ٢ من ٨</div><h2>السيناريو</h2>
+<p>الساعة ١٠:١٥ صباحاً في الحصة الثالثة، والفصول مشغولة في الأدوار الثلاثة. فجأة ينقطع التيار عن المبنى كله: تنطفئ الإنارة، ويتوقف التكييف والإنذار الآلي والإنترنت.</p>
+<p>بعد دقائق، تعلق طالبة من ذوات الإعاقة الحركية ومرافقتها في المصعد بين الدور الأول والثاني. ثم تظهر رائحة احتراق ودخان خفيف من غرفة الكهرباء في الدور الأرضي، فتقرر المديرة الإخلاء الكامل بإشارة يدوية لأن الإنذار معطل.</p>
+<p>أثناء النزول يصيب إحدى الطالبات ضيق تنفس على الدرج. وفي نقطة التجمع يطلع عدد الدور الثاني ناقصاً طالبة، ثم يجدها الدفاع المدني في دورة مياه الدور الثاني. وفي الختام يتجمع أولياء الأمور عند البوابة.</p>
+<h3>المستجدات بالترتيب</h3>
+<div class="tl" id="tl"></div>
+<p class="exnote">الأعداد وأسماء الدرج والمخارج والغرف في القصة أمثلة افتراضية لغرض التدريب.</p>
+<button class="p" id="copyStory">نسخ القصة للواتساب</button>
+<div class="next" data-n="scenario"></div>
+</section>
+
+<!-- ٣ الأدوار -->
+<style>
+.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.rg h3{color:var(--g)}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:15px;margin-block:10px}.kv dt{color:var(--mute)}.kv dd{margin:0;font-weight:500}
+.rg ul{margin:.3em 0 0;padding-inline-start:1.2em}
+</style>
+<section id="v-roles" class="view w" hidden>
+<div class="step">الخطوة ٣ من ٨</div><h2>الأدوار الثلاثة</h2>
+<p class="lead">اكتبي اسم مسؤولة كل دور. توزيع الفصول والأعداد ومسارات الإخلاء في البطاقات <b>أمثلة</b>، عدّليها على خطة المدرسة المعتمدة.</p>
+<div class="last"><p><b>٦١ طالبة من التربية الخاصة:</b> لكل طالبة تحتاج مساعدة في الإخلاء مرافقة محددة بالاسم، وتُكتب أسماؤهن مع مرافقاتهن في كشف كل دور، وينزلن مع مرافقاتهن بالدرج بدون المصعد.</p></div>
+<div class="rg" id="rg"></div>
+<div class="next" data-n="roles"></div>
+</section>
+
+<!-- ٤ التدريب -->
+<style>
+.floors{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-block:14px}
+.floors button{min-height:84px;text-align:start;padding:14px 16px;border-width:2px}
+.floors button b{display:block;font-size:19px}
+.inj{border-inline-start:6px solid var(--r)}
+.clock{font-size:28px;font-weight:700;color:var(--r);font-variant-numeric:tabular-nums}
+.prog{height:8px;background:var(--soft);border-radius:9px;overflow:hidden;margin-block:10px}.prog i{display:block;height:100%;background:var(--g)}
+.model{background:var(--soft);border-radius:12px;padding:12px 16px;margin-top:12px}
+.model ul{margin:.3em 0;padding-inline-start:1.2em}
+.rate button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+</style>
+<section id="v-train" class="view w" hidden>
+<div class="step">الخطوة ٤ من ٨</div><h2>التدريب الفردي</h2>
+<p class="lead">كل مسؤولة تختار دورها، تكتب قرارها في كل مستجد، ثم تقارنه بنموذج الإجابة وتقيّم نفسها.</p>
+<div id="tr"></div>
+<div class="next" data-n="train"></div>
+</section>
+
+<!-- ٥ واتساب -->
+<style>
+.msgs{display:grid;gap:12px;max-width:760px}
+.msg{background:light-dark(#e3f5e8,#15301f);border-radius:16px 4px 16px 16px;padding:14px 16px;white-space:pre-wrap;line-height:1.75}
+.msg .row{margin-bottom:6px}.msg b{color:var(--g)}
+</style>
+<section id="v-whatsapp" class="view w" hidden>
+<div class="step">الخطوة ٥ من ٨</div><h2>لقاء واتساب</h2>
+<p class="lead">أنشئي مجموعة «تمرين ١١٥ – انقطاع الكهرباء» وأضيفي مسؤولات الأدوار والمديرة. انسخي الرسائل بالترتيب، وأعطي كل مستجد ٣ دقائق للرد.</p>
+<div class="msgs" id="msgs"></div>
+<div class="next" data-n="whatsapp"></div>
+</section>
+
+<!-- ٦ المنسقة -->
+<style>
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.st .card b{display:block;margin-bottom:8px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{padding:0 12px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+pre.out{white-space:pre-wrap;background:var(--soft);border-radius:12px;padding:14px;font:15px/1.8 Thmanyah,Tahoma,sans-serif;margin:10px 0}
+.ad{display:grid;gap:14px}
+.rf{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.rf label{font-size:15px;font-weight:500}.rf .wide{grid-column:1/-1}
+</style>
+<section id="v-admin" class="view w" hidden>
+<div class="step">الخطوة ٦ من ٨</div>
+<div class="row sb"><h2 style="margin:0">لوحة المنسقة</h2><div class="clock" id="aclock">٠٠:٠٠</div></div>
+<p class="lead">أثناء لقاء واتساب، سجّلي رد كل دور في كل مستجد. كل شيء يُحفظ في هذا المتصفح فقط.</p>
+<div class="ad">
+<div class="row"><button class="p" id="astart">ابدئي الوقت</button><button id="aprev">السابق</button><button id="anext">التالي</button><button id="acopy">نسخ رسالة المستجد</button></div>
+<div class="card inj" id="acur"></div>
+<div class="st" id="ast"></div>
+<label><b>ملاحظاتك على هذا المستجد</b><textarea id="anote" rows="3" placeholder="مثال: الدور الثاني تأخر في رفع العدد دقيقتين"></textarea></label>
+<div class="row"><button class="p" id="arep">إصدار التقرير الختامي</button><button class="x" id="areset">تصفير التمرين</button></div>
+<div id="aout"></div>
+</div>
+<div class="next" data-n="admin"></div>
+</section>
+
+<!-- ٧ التجهيزات -->
+<style>
+.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+.eq label{display:flex;gap:10px;align-items:center;min-height:46px;padding:6px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);line-height:1.5}
+.eq input{width:22px;height:22px;accent-color:var(--g);flex:none}
+.plan svg{width:100%;height:auto;display:block;color:var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;line-height:1.4}.nums b{display:block;font-size:28px;color:var(--r)}
+</style>
+<section id="v-plan" class="view w" hidden>
+<div class="step">الخطوة ٧ من ٨</div><h2>التجهيزات والمخطط</h2>
+<p class="lead">جهّزي هذي الأشياء قبل يوم التمرين. ما تؤشرين عليه يُحفظ في هذا المتصفح.</p>
+<div class="eq" id="eq"></div>
+<h3 style="margin-top:26px">مخطط المبنى <span class="ex">مثال توضيحي</span></h3>
+<div class="card plan">
+<svg viewBox="0 0 760 360" role="img" aria-label="مقطع للمبنى يوضح الأدوار الثلاثة والدرجين والمصعد وغرفة الكهرباء ومسارات الإخلاء">
+<g font-family="Thmanyah" font-size="14" fill="currentColor">
+<rect x="20" y="20" width="560" height="300" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="20" y1="120" x2="580" y2="120" stroke="currentColor"/><line x1="20" y1="220" x2="580" y2="220" stroke="currentColor"/>
+<g fill="#00843d" opacity=".25"><rect x="30" y="30" width="70" height="80"/><rect x="30" y="130" width="70" height="80"/><rect x="30" y="230" width="70" height="80"/><rect x="500" y="30" width="70" height="80"/><rect x="500" y="130" width="70" height="80"/><rect x="500" y="230" width="70" height="80"/></g>
+<text x="65" y="74" text-anchor="middle">درج (أ)</text><text x="65" y="174" text-anchor="middle">درج (أ)</text><text x="65" y="274" text-anchor="middle">درج (أ)</text>
+<text x="535" y="74" text-anchor="middle">درج (ب)</text><text x="535" y="174" text-anchor="middle">درج (ب)</text><text x="535" y="274" text-anchor="middle">درج (ب)</text>
+<rect x="440" y="30" width="46" height="280" fill="none" stroke="currentColor" stroke-dasharray="4 4"/><text x="463" y="174" text-anchor="middle" transform="rotate(-90 463 170)">المصعد</text>
+<text x="270" y="60" text-anchor="middle" font-weight="700">الدور الثاني</text><text x="270" y="84" text-anchor="middle">فصول ٢٠١–٢٠٦ • معمل الحاسب • دورات مياه</text>
+<text x="270" y="160" text-anchor="middle" font-weight="700">الدور الأول</text><text x="270" y="184" text-anchor="middle">فصول ١٠١–١٠٦ • مركز مصادر التعلم</text>
+<text x="230" y="250" text-anchor="middle" font-weight="700">الدور الأرضي</text><text x="230" y="274" text-anchor="middle">الإدارة • المقصف • مختبر العلوم</text>
+<rect x="340" y="236" width="88" height="66" fill="#c9211a"/><text x="384" y="266" text-anchor="middle" fill="#fff">غرفة</text><text x="384" y="284" text-anchor="middle" fill="#fff">الكهرباء</text>
+<path d="M30 300 H0" stroke="#00843d" stroke-width="4"/><path d="M570 300 H600 V330 H600" stroke="#00843d" stroke-width="4" fill="none"/>
+<rect x="600" y="318" width="150" height="36" rx="8" fill="#00843d"/><text x="675" y="341" text-anchor="middle" fill="#fff" font-weight="700">نقطة التجمع</text>
+<text x="600" y="60">المخرج (أ): غربي</text><text x="600" y="84">المخرج (ب): شرقي</text><text x="600" y="36" fill="#a07a00" font-weight="700">مثال توضيحي</text>
+<text x="600" y="130" fill="#c9211a">عند الدخان قرب غرفة</text><text x="600" y="150" fill="#c9211a">الكهرباء يُستخدم (أ) فقط</text>
+</g></svg>
+<p class="muted" style="margin:8px 0 0">هذا مخطط مثال وليس مخطط المدرسة الفعلي. ثبّتي عليه أسماء المخارج والدرج والغرف حسب مبنى المدرسة.</p>
+</div>
+<h3 style="margin-top:26px">أرقام الطوارئ</h3>
+<div class="nums"><div><b>٩١١</b>مركز البلاغات الموحد</div><div><b>٩٩٨</b>الدفاع المدني</div><div><b>٩٩٧</b>الهلال الأحمر</div><div><b>٩٣٣</b>طوارئ الكهرباء</div></div>
+<div class="next" data-n="plan"></div>
+</section>
+
+<!-- ٨ التقارير -->
+<section id="v-reports" class="view w" hidden>
+<div class="step">الخطوة ٨ من ٨</div><h2>التقارير</h2>
+<p class="lead">تقارير التدريب الفردي وتقرير المنسقة الختامي المحفوظة في هذا المتصفح. انسخيها وأرسليها للمديرة.</p>
+<div id="reps" style="display:grid;gap:12px"></div>
+<div class="next" data-n="reports"></div>
+</section>
+</main>
+
+<style>
+footer{background:var(--gd);color:#fff;margin-top:40px}
+footer .w{padding-block:22px;display:grid;gap:4px;font-size:15px}
+footer small{opacity:.8;font-size:14px}
+</style>
+<footer><div class="w">
+<div>منسقة الأمن والسلامة: <b>حصة آل طالب</b> • مديرة المدرسة: <b>بدرية البوقان</b></div>
+<small>المواقف والأعداد افتراضية، والمحتوى أداة تدريبية تُراجع على خطة الإخلاء المعتمدة في المدرسة.</small>
+</div></footer>
+
+<script>
+{
+const A=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ld=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const copy=async(t,btn)=>{try{await navigator.clipboard.writeText(t);if(btn){const o=btn.textContent;btn.textContent='تم النسخ';setTimeout(()=>btn.textContent=o,1500)}}catch(e){if(btn)btn.textContent='تعذّر النسخ، حدّدي النص يدوياً'}};
+
+const FL=[
+{k:'g',n:'الدور الأرضي',s:'الإدارة • المقصف • مختبر العلوم • غرفة الكهرباء',c:'نحو ٩٩ طالبة',st:'الدرج (أ) والمخرج الغربي',sp:'الصف (أ) في نقطة التجمع',d:['إطلاق إشارة الإخلاء اليدوية (صفارة أو مكبر صوت)','التواصل مع ٩١١ والدفاع المدني بتوجيه المديرة','تأمين غرفة الكهرباء والمختبر','استقبال فرق الطوارئ عند البوابة','إدارة نقطة استلام أولياء الأمور']},
+{k:'f1',n:'الدور الأول',s:'فصول ١٠١–١٠٦ • مركز مصادر التعلم',c:'نحو ١٦٥ طالبة',st:'الدرج (ب) والمخرج الشرقي',sp:'الصف (ب) في نقطة التجمع',d:['إبقاء الطالبات في الفصول حتى قرار الإخلاء','تجهيز الكشافات وكشوف الحضور الورقية','تنظيم النزول بصف واحد على الدرج','مساندة أي طالبة تتعثر دون إيقاف الطابور','رفع العدد للمنسقة فور الوصول']},
+{k:'f2',n:'الدور الثاني',s:'فصول ٢٠١–٢٠٦ • معمل الحاسب • المصعد',c:'نحو ١٥٥ طالبة',st:'الدرج (ب) بعد خلو الدور الأول',sp:'الصف (ج) في نقطة التجمع',d:['متابعة المصعد وطمأنة من فيه','إطفاء أجهزة معمل الحاسب','النزول آخر الأدوار بعد خلو الدرج','تفقد الفصول ودورات المياه قبل المغادرة','مطابقة الكشف بالأسماء في نقطة التجمع']}
+];
+
+const INJ=[
+{t:0,ti:'انقطاع شامل للكهرباء',tx:'الساعة ١٠:١٥ انقطعت الكهرباء عن المبنى كله. الممرات شبه مظلمة، والتكييف متوقف، والإنذار الآلي لا يعمل، والإنترنت مقطوع. بعض الطالبات خرجن للممرات وفيه صراخ في الدور الثاني.',
+ q:{g:['وش أول ثلاث خطوات تسوينها في الدور الأرضي خلال أول دقيقتين؟',['تهدئة الطالبات وإبقاؤهن في أماكنهن، وإرجاع من في الممرات أو المقصف لأقرب فصل.','إيقاف مواقد ومصادر الغاز والأجهزة في مختبر العلوم.','إبلاغ المنسقة بحالة الدور بصيغة قصيرة: «الأرضي: هادئ، لا إصابات».']],
+ f1:['وش أول ثلاث خطوات في الدور الأول؟',['كل معلمة تبقى في فصلها وتمنع الخروج للممرات.','فتح الستائر للإضاءة الطبيعية وتجهيز الكشافات.','رفع حالة الدور للمنسقة: العدد التقريبي وأي ملاحظة.']],
+ f2:['فيه صراخ وطالبات في الممر. وش تسوين؟',['تهدئة بصوت واضح وإرجاع الطالبات لفصولهن.','التأكد هل المصعد كان شغّال وقت الانقطاع، وهل فيه أحد.','إطفاء أجهزة معمل الحاسب، ثم إبلاغ المنسقة.']]}},
+{t:3,ti:'طالبة عالقة في المصعد',tx:'طالبة من ذوات الإعاقة الحركية ومرافقتها عالقتان في المصعد بين الدور الأول والثاني. الطالبة خائفة، والمرافقة تطرق الباب.',
+ q:{g:['وش دور الأرضي في هذا الموقف؟',['تتصل المديرة أو من تكلفها بـ ٩١١ أو الدفاع المدني ٩٩٨ وتحدد الموقع بدقة.','الاتصال بالشركة المشغلة للمصعد إن وُجد رقمها.','تجهيز البوابة لاستقبال الفرق وتحديد مرافقة توصلهم.']],
+ f1:['المصعد عند حد دورك. وش تسوين؟',['منع التجمهر أمام باب المصعد.','عدم محاولة فتح الباب يدوياً.','إبقاء معلمة قريبة لتطمين العالقتين بالصوت حتى وصول الفرق.']],
+ f2:['وش تسوين وأنتِ أقرب دور للمصعد؟',['تواصل صوتي هادئ مع العالقتين: «الفرق جاية، لا تحاولون فتح الباب».','إبلاغ المنسقة فوراً: من في المصعد، ومكانه بالضبط، وحالتهن.','عدم فتح الباب أو استخدام أدوات، فالإخراج يكون بفني أو بالدفاع المدني.']]}},
+{t:6,ti:'دخان من غرفة الكهرباء وقرار الإخلاء',tx:'ظهرت رائحة احتراق ودخان خفيف من غرفة الكهرباء في الدور الأرضي قرب الدرج (ب). المديرة تقرر الإخلاء الكامل، والإنذار الآلي معطل.',
+ q:{g:['كيف تُبلغون المبنى بالإخلاء والإنذار معطل؟ ووش تسوين بغرفة الكهرباء؟',['إشارة يدوية متفق عليها: صفارة متقطعة ومكبر صوت يدوي، ومرسال لكل دور.','إغلاق باب غرفة الكهرباء وعدم استخدام الماء، والطفاية (ثاني أكسيد الكربون) فقط لمن هي مدربة وإن كان آمناً.','الإخلاء من المخرج الغربي (أ) لأن الدرج (ب) قريب من الدخان.']],
+ f1:['وصلتك إشارة الإخلاء. كيف تنزلون؟',['التحويل إلى الدرج (أ) لأن (ب) قريب من الدخان.','صف واحد، واليد على الدرابزين، ومعلمة في المقدمة وأخرى في المؤخرة بكشاف.','أخذ كشف الحضور الورقي وإغلاق أبواب الفصول بدون قفل.']],
+ f2:['دورك الأعلى والدرج مزدحم. وش ترتيبك؟',['الانتظار المنظم حتى يخلو الدرج (أ) من الدور الأول، ثم النزول.','آخر معلمة تتفقد الفصول ودورات المياه ومعمل الحاسب وتغلق الأبواب.','إبلاغ المنسقة: «الثاني بدأ النزول».']]}},
+{t:10,ti:'ضيق تنفس على الدرج',tx:'أثناء النزول، طالبة من الدور الأول عندها ربو أصابها ضيق تنفس على الدرج (أ)، وتوقفت. الطابور خلفها توقف والزحام يزيد.',
+ q:{g:['وش يسوي الأرضي؟',['المسعفة تتوجه بحقيبة الإسعافات وبخاخ الطالبة إن كان في ملفها.','الاتصال بالهلال الأحمر ٩٩٧ إذا لم تتحسن.','متابعة استمرار الإخلاء من المخرج الغربي.']],
+ f1:['الطالبة من دورك. كيف تتصرفين؟',['إبعادها إلى جانب الدرج أو منبسطه بهدوء، ومعلمة تبقى معها.','إعادة حركة الطابور فوراً.','إبلاغ المنسقة باسم الطالبة وموقعها.']],
+ f2:['طابورك متوقف خلفهم. وش تسوين؟',['إبقاء الطالبات ثابتات بهدوء، بدون دفع وبدون رجوع للفصول.','متابعة التعليمات حتى يتحرك الطابور.','عدم التحويل للدرج (ب) لأنه قرب الدخان.']]}},
+{t:15,ti:'العدد ناقص في نقطة التجمع',tx:'في نقطة التجمع طلع عدد الدور الثاني ناقص طالبة واحدة. وصلت فرقة الدفاع المدني للبوابة.',
+ q:{g:['وش تسوين مع الدفاع المدني؟',['تسليم قائد الفرقة اسم الطالبة وفصلها وآخر مكان شوهدت فيه.','تأكيد عدم دخول أي منسوبة للمبنى.','تسليمهم مفاتيح المبنى والمخطط، والتأكيد على مكان غرفة الكهرباء.']],
+ f1:['وش تسوين وعدد دورك مكتمل؟',['رفع العدد للمنسقة بصيغة: «الأول مكتمل: ١٦٥».','إبقاء الطالبات في الصف (ب) بهدوء.','مساندة الدور الثاني بالسؤال بين الطالبات.']],
+ f2:['عندك طالبة ناقصة. وش خطواتك؟',['مطابقة الكشف بالأسماء فوراً لتحديد الطالبة.','سؤال زميلاتها عن آخر مكان شافوها فيه.','إبلاغ المنسقة بالاسم والفصل وآخر موقع، وعدم الرجوع للمبنى.']]},
+ after:'النتيجة: الدفاع المدني وجد الطالبة في دورة مياه الدور الثاني، وأخرجها سالمة.'},
+{t:20,ti:'أولياء الأمور عند البوابة',tx:'انتشرت صور الدخان في مجموعات الأمهات، وأولياء أمور يتجمعون عند البوابة ويطلبون أخذ بناتهم فوراً.',
+ q:{g:['كيف تديرون البوابة والتواصل؟',['رسالة رسمية واحدة من الإدارة: الجميع بخير، والإخلاء احترازي، ومكان الاستلام.','نقطة استلام عند البوابة بكشف توقيع، ولا تُسلّم إلا لولي الأمر المسجل.','منع دخول المبنى حتى يأذن الدفاع المدني.']],
+ f1:['بعض الطالبات يتصلن بأهلهن ويبين يمشين. وش تسوين؟',['تبقى الطالبات في الصف حتى يُنادى عليهن من نقطة الاستلام.','لا تغادر طالبة بدون تسجيل في الكشف.','طمأنتهن ونقل الرسالة الرسمية لهن.']],
+ f2:['وش يسوي الثاني الحين؟',['متابعة الطالبة التي أُخرجت، وتسجيل حالتها.','بقية الطالبات في الصف (ج) حتى الاستلام الرسمي.','تحديث الكشف: من سُلّمت ولمن.']]}}
+];
+
+const tm=m=>A(String(10+Math.floor((15+m)/60)).padStart(2,'0')+':'+String((15+m)%60).padStart(2,'0'));
+
+/* timeline */
+$('tl').innerHTML=INJ.map((x,i)=>`<div><span>${tm(x.t)}</span><i class="${i==2||i==4?'hot':''}">${x.ti}</i></div>`).join('');
+
+/* routing */
+const ST=[
+['video','شرائح العرض','١٤ شريحة تشرح الفرضية','الجميع'],
+['scenario','السيناريو','قصة الانقطاع والمستجدات الستة','الجميع'],
+['roles','الأدوار الثلاثة','مسؤولة كل دور ومهامها ومسارها','المنسقة'],
+['train','التدريب الفردي','كل مسؤولة تتدرب على دورها','مسؤولات الأدوار'],
+['whatsapp','لقاء واتساب','رسائل جاهزة للمجموعة بالترتيب','المنسقة'],
+['admin','لوحة المنسقة','متابعة الردود والتقرير الختامي','المنسقة'],
+['plan','التجهيزات والمخطط','قائمة التجهيزات وأرقام الطوارئ','المنسقة'],
+['reports','التقارير','نسخ التقارير وإرسالها','الجميع']];
+const views=['home',...ST.map(s=>s[0])];
+$('nav').innerHTML='<a href="#home">الرئيسية</a>'+ST.map((s,i)=>`<a href="#${s[0]}"><b>${A(i+1)}</b>${s[1]}</a>`).join('');
+$('steps').innerHTML=ST.map((s,i)=>`<a href="#${s[0]}"><b>${A(i+1)}</b><div><strong>${s[1]}</strong><span>${s[2]}</span></div><em>${s[3]}</em></a>`).join('');
+document.querySelectorAll('.next').forEach(el=>{const i=ST.findIndex(s=>s[0]==el.dataset.n);const pv=i>0?ST[i-1]:null,nx=ST[i+1];
+ el.innerHTML=(pv?`<button data-go="${pv[0]}">السابق: ${pv[1]}</button>`:'<button data-go="home">الرئيسية</button>')+(nx?`<button class="p" data-go="${nx[0]}">التالي: ${nx[1]}</button>`:'<button class="p" data-go="home">العودة للرئيسية</button>')});
+function route(){const h=location.hash.slice(1);const v=views.includes(h)?h:'home';
+ views.forEach(n=>$('v-'+n).hidden=n!==v);
+ document.querySelectorAll('#nav a').forEach(a=>{if(a.getAttribute('href')=='#'+v){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'center'})}else a.removeAttribute('aria-current')});
+ if(v!='video'){const vd=$('vd');if(vd&&!vd.paused)vd.pause()}
+ if(v=='reports')drawReps();}
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)location.hash=g.dataset.go});
+
+/* reports store */
+const REPK='s115-reports';
+const addRep=r=>{const l=ld(REPK,[]);l.unshift(r);sv(REPK,l)};
+function drawReps(){const l=ld(REPK,[]);
+ $('reps').innerHTML=l.length?l.map((r,i)=>`<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(r.title)}</b><span class="muted">${esc(r.date)}</span></div><pre class="out">${esc(r.text)}</pre><div class="row"><button data-rc="${i}">نسخ</button><button class="x" data-rd="${i}">حذف</button></div></div>`).join(''):'<div class="card">ما فيه تقارير بعد. أكملي تدريباً فردياً أو أصدري تقرير المنسقة.</div>';}
+$('reps').addEventListener('click',e=>{const l=ld(REPK,[]);const c=e.target.dataset.rc,d=e.target.dataset.rd;
+ if(c!=null)copy(l[c].text,e.target);
+ if(d!=null){if(e.target.dataset.sure){l.splice(d,1);sv(REPK,l);drawReps()}else{e.target.dataset.sure=1;e.target.textContent='اضغطي مرة ثانية للتأكيد'}}});
+const today=()=>{const d=new Date();return A(d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear()+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'))};
+
+/* individual training */
+const RT=[['done','منجز',2],['part','جزئي',1],['no','لم يُنجز',0]];
+let T=ld('s115-tr',null);
+const fl=k=>FL.find(f=>f.k==k);
+function drawTr(){const el=$('tr');
+ if(!T){el.innerHTML=`<h3>اختاري دورك</h3><div class="floors">${FL.map(f=>`<button data-fl="${f.k}"><b>${f.n}</b><span class="muted">${f.s}</span></button>`).join('')}</div>`;return}
+ const f=fl(T.f);
+ if(T.i>=INJ.length){const sc=T.r.reduce((a,r)=>a+(RT.find(x=>x[0]==r)||[0,0,0])[2],0),mx=INJ.length*2;
+  el.innerHTML=`<div class="card"><h3>انتهى التمرين: ${f.n}</h3><p class="clock" style="color:var(--g)">${A(Math.round(sc/mx*100))}٪</p><p>${A(sc)} من ${A(mx)} حسب تقييمك الذاتي.</p><div class="row"><button class="p" id="trSave">احفظي التقرير في «تقاريري»</button><button id="trNew">تدريب جديد</button></div></div>`;return}
+ const x=INJ[T.i],q=x.q[T.f],sh=T.show;
+ el.innerHTML=`<div class="row" style="justify-content:space-between"><b>${f.n}</b><span class="muted">المستجد ${A(T.i+1)} من ${A(INJ.length)}</span></div>
+ <div class="prog"><i style="width:${T.i/INJ.length*100}%"></i></div>
+ <div class="card inj"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${x.ti}</h3><span class="clock">${tm(x.t)}</span></div><p>${x.tx}</p>
+ <label><b>${q[0]}</b><textarea id="trA" rows="4" placeholder="اكتبي قرارك وخطواتك بالترتيب">${esc(T.a[T.i]||'')}</textarea></label>
+ ${sh?`<div class="model"><b>نموذج الإجابة</b><ul>${q[1].map(s=>`<li>${s}</li>`).join('')}</ul>${x.after?`<p><b>${x.after}</b></p>`:''}</div>
+ <p style="margin-bottom:6px"><b>قيّمي إجابتك</b></p><div class="row rate">${RT.map(r=>`<button data-rt="${r[0]}" aria-pressed="${T.r[T.i]==r[0]}">${r[1]}</button>`).join('')}</div>`:''}
+ <div class="row" style="margin-top:14px">${sh?`<button class="p" id="trNext" ${T.r[T.i]?'':'disabled'}>${T.i==INJ.length-1?'إنهاء التمرين':'المستجد التالي'}</button>`:`<button class="p" id="trShow">اعرضي نموذج الإجابة</button>`}<button id="trNew">ابدئي من جديد</button></div></div>`;}
+$('tr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const ta=$('trA');if(ta&&T)T.a[T.i]=ta.value;
+ if(b.dataset.fl){T={f:b.dataset.fl,i:0,a:[],r:[],show:false}}
+ else if(b.id=='trShow')T.show=true;
+ else if(b.dataset.rt)T.r[T.i]=b.dataset.rt;
+ else if(b.id=='trNext'){T.i++;T.show=false}
+ else if(b.id=='trNew')T=null;
+ else if(b.id=='trSave'){const f=fl(T.f);const sc=T.r.reduce((a,r)=>a+(RT.find(x=>x[0]==r)||[0,0,0])[2],0);
+  const text=`تقرير تدريب فردي – ${f.n}\nالمدرسة ١١٥ الثانوية – تمرين انقطاع الكهرباء\nالنتيجة الذاتية: ${A(sc)} من ${A(INJ.length*2)}\n\n`+INJ.map((x,i)=>`${A(i+1)}. ${x.ti} (${tm(x.t)})\nإجابتي: ${T.a[i]||'—'}\nتقييمي: ${(RT.find(r=>r[0]==T.r[i])||[0,'—'])[1]}`).join('\n\n');
+  addRep({title:'تدريب فردي – '+f.n,date:today(),text});b.textContent='حُفظ في «تقاريري»';b.disabled=true;return}
+ sv('s115-tr',T);drawTr();if(b.dataset.fl||b.id=='trNext')$('v-train').scrollIntoView()});
+$('tr').addEventListener('input',e=>{if(e.target.id=='trA'&&T){T.a[T.i]=e.target.value;sv('s115-tr',T)}});
+
+/* narration */
+const NAR=[[0,'المدرسة ١١٥ الثانوية تقدم: فرضية انقطاع الكهرباء.'],[6,'يوم دراسي عادي، والفصول مشغولة في الأدوار الثلاثة.'],[13,'وفجأة ينقطع التيار عن المبنى كله، فتنطفئ الإنارة ويتوقف الإنذار الآلي.'],[21,'نتدرب لنعرف ماذا نفعل في أول دقيقتين، ونتصرف بهدوء، ونجرب وسائل الإبلاغ البديلة، ونحافظ على سلامة الجميع.'],[32,'من المخاطر المحتملة: ظلام الممرات والدرج، وتعطل الإنذار، وعلوق أحد في المصعد، والتدافع، وخطر الكهرباء عند عودة التيار.'],[43,'في أول دقيقتين: تبقى كل معلمة مع فصلها، ونضيء الكشافات، وتبلغ مسؤولة كل دور المنسقة بحالة دورها.'],[54,'قرار الإخلاء للمديرة. ولأن الإنذار معطل، نستخدم الصفارة ومكبر الصوت، ولا نتوجه لدرج مظلم أو قريب من الخطر.'],[65,'الدور الأرضي يطلق الإشارة ويتواصل مع الطوارئ، والدور الأول ينزل في صف واحد، والدور الثاني ينزل آخراً بعد أن يتفقد الفصول.'],[77,'عزيزتي الطالبة: استمعي لمعلمتك، وامسكي الدرابزين، ولا تركضي، ولا تستخدمي المصعد، ولا ترجعي للحقيبة.'],[88,'وأنتِ يا معلمة مرجع فصلك: طمئني الطالبات، وخذي كشف الحضور، ورافقي فصلك حتى نقطة التجمع.'],[98,'في نقطة التجمع نطابق العدد مع الكشف ونرفعه للمنسقة، وأي نقص يُبلَّغ فوراً دون العودة للمبنى.'],[109,'بعد الإخلاء نرسل رسالة رسمية واحدة للأهالي، ونسلّم الطالبات بكشف توقيع، ولا نعود للمبنى إلا بإذن.'],[119,'الهدوء تصرّف، والاستعداد مسؤوليتنا.'],[126,'إعداد وإشراف: منسقة الأمن والسلامة حصة آل طالب، ومديرة المدرسة بدرية البوقان.']];
+const ts=t=>A(Math.floor(t/60)+':'+String(t%60).padStart(2,'0'));
+$('copyNar').onclick=e=>copy('شرائح العرض – فرضية انقطاع الكهرباء – المدرسة ١١٥ الثانوية\n\n'+NAR.map((n,i)=>`${A(i+1)}. ${n[1]}`).join('\n\n'),e.target);
+/* slides */
+const tk=$('track'),NS=NAR.length;let cur=0;
+tk.innerHTML=NAR.map((n,i)=>`<img src="slides/s${String(i).padStart(2,'0')}.jpg" alt="${esc(n[1])}" loading="${i<2?'eager':'lazy'}" width="1280" height="720">`).join('');
+const upd=()=>{$('dCount').textContent=A(cur+1)+' / '+A(NS);$('dCap').textContent=NAR[cur][1];$('dPrev').disabled=cur==0;$('dNext').disabled=cur==NS-1};
+const go=i=>{cur=Math.max(0,Math.min(NS-1,i));tk.children[cur].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});upd()};
+let st;tk.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const w=tk.clientWidth;if(!w)return;const i=Math.round(Math.abs(tk.scrollLeft)/w);if(i!=cur){cur=Math.max(0,Math.min(NS-1,i));upd()}},80)});
+$('dPrev').onclick=()=>go(cur-1);$('dNext').onclick=()=>go(cur+1);
+$('deck').addEventListener('keydown',e=>{if(e.key=='ArrowLeft'){go(cur+1);e.preventDefault()}if(e.key=='ArrowRight'){go(cur-1);e.preventDefault()}});
+$('dFull').onclick=async()=>{const d=$('deck');try{if(document.fullscreenElement)await document.exitFullscreen();else{await d.requestFullscreen();d.focus()}}catch(err){$('dFull').textContent='ملء الشاشة غير متاح هنا'}};
+upd();
+/* story copy */
+$('copyStory').onclick=e=>copy([...document.querySelectorAll('#v-scenario > p:not(.muted)')].map(p=>p.textContent).join('\n\n')+'\n\nالمستجدات:\n'+INJ.map((x,i)=>`${A(i+1)}. ${tm(x.t)} – ${x.ti}`).join('\n')+'\n\nالمدرسة ١١٥ الثانوية – تمرين مكتبي دون تنفيذ فعلي',e.target);
+/* whatsapp messages */
+const open=`تمرين مكتبي – المدرسة ١١٥ الثانوية\nانقطاع الكهرباء (دون تنفيذ فعلي)\n\nأهلاً بكن. بنرسل ستة مستجدات بالترتيب، وكل مسؤولة ترد عن دورها خلال ٣ دقائق بهالصيغة:\n[الدور] – [القرار] – [الخطوات بالترتيب]\n\nلا تتحرك أي طالبة فعلياً، والردود كتابية فقط.\nالمنسقة: حصة آل طالب`;
+const waMsg=(x,i)=>`المستجد ${A(i+1)} – الساعة ${tm(x.t)}\n${x.ti}\n\n${x.tx}\n\n`+FL.map(f=>`• ${f.n}: ${x.q[f.k][0]}`).join('\n')+(x.after?`\n\n(بعد الردود ترسل المنسقة: ${x.after})`:'');
+const close=`انتهى التمرين، شكراً لكن.\nبعد قليل نرسل التقرير الختامي، ونتناقش ١٥ دقيقة في نماذج الإجابات.`;
+const allMsgs=[['رسالة الافتتاح',open],...INJ.map((x,i)=>['المستجد '+A(i+1),waMsg(x,i)]),['رسالة الختام',close]];
+$('msgs').innerHTML=allMsgs.map((m,i)=>`<div class="msg"><div class="row"><b>${m[0]}</b><button data-wm="${i}">نسخ</button></div>${esc(m[1])}</div>`).join('');
+$('msgs').addEventListener('click',e=>{const i=e.target.dataset.wm;if(i!=null)copy(allMsgs[i][1],e.target)});
+
+/* admin */
+const SS=[['none','لم يرد'],['part','جزئي'],['full','مكتمل']];
+let AD=ld('s115-admin',{i:0,st:{},nt:{},t0:null,el:0});
+
+let tick=null;
+const secs=()=>AD.el+(AD.t0?Math.floor((Date.now()-AD.t0)/1000):0);
+const drawClock=()=>{const s=secs();$('aclock').textContent=A(String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'))};
+function drawAd(){const x=INJ[AD.i];
+ $('acur').innerHTML=`<div class="row" style="justify-content:space-between"><h3 style="margin:0">المستجد ${A(AD.i+1)}: ${x.ti}</h3><span class="clock" style="font-size:22px">${tm(x.t)}</span></div><p style="margin-bottom:0">${x.tx}</p>`;
+ $('ast').innerHTML=FL.map(f=>{const v=(AD.st[AD.i]||{})[f.k]||'none';return `<div class="card"><b>${f.n}</b><div class="seg">${SS.map(s=>`<button data-af="${f.k}" data-as="${s[0]}" aria-pressed="${v==s[0]}">${s[1]}</button>`).join('')}</div></div>`}).join('');
+ $('anote').value=AD.nt[AD.i]||'';
+ $('aprev').disabled=AD.i==0;$('anext').disabled=AD.i==INJ.length-1;
+ $('astart').textContent=AD.t0?'إيقاف الوقت':(AD.el?'استئناف الوقت':'ابدئي الوقت');drawClock();}
+const save=()=>sv('s115-admin',AD);
+$('ast').addEventListener('click',e=>{const b=e.target.closest('[data-af]');if(!b)return;AD.st[AD.i]=AD.st[AD.i]||{};AD.st[AD.i][b.dataset.af]=b.dataset.as;save();drawAd()});
+$('anote').addEventListener('input',e=>{AD.nt[AD.i]=e.target.value;save()});
+$('aprev').onclick=()=>{AD.i--;save();drawAd()};$('anext').onclick=()=>{AD.i++;save();drawAd()};
+$('acopy').onclick=e=>copy(waMsg(INJ[AD.i],AD.i),e.target);
+const run=()=>{clearInterval(tick);if(AD.t0)tick=setInterval(drawClock,1000)};
+$('astart').onclick=()=>{if(AD.t0){AD.el=secs();AD.t0=null}else AD.t0=Date.now();save();run();drawAd()};
+$('areset').onclick=e=>{const b=e.target;if(!b.dataset.sure){b.dataset.sure=1;b.textContent='اضغطي مرة ثانية للتصفير';return}
+ delete b.dataset.sure;b.textContent='تصفير التمرين';AD={i:0,st:{},nt:{},t0:null,el:0};save();run();$('aout').innerHTML='';drawAd()};
+$('arep').onclick=()=>{const lbl=v=>(SS.find(s=>s[0]==v)||SS[0])[1];let full=0;
+ const lines=INJ.map((x,i)=>{const s=AD.st[i]||{};FL.forEach(f=>{if(s[f.k]=='full')full++});
+  return `${A(i+1)}. ${x.ti} (${tm(x.t)})\n`+FL.map(f=>`   ${f.n}: ${lbl(s[f.k])}`).join('\n')+(AD.nt[i]?`\n   ملاحظة: ${AD.nt[i]}`:'')}).join('\n\n');
+ const s=secs();
+ const text=`التقرير الختامي – تمرين انقطاع الكهرباء (تمرين مكتبي)\nالمدرسة ١١٥ الثانوية | إدارة تعليم الرياض • الأمن والسلامة\nالتاريخ: ${today()}\nعدد الطالبات: ٤١٩ • التربية الخاصة: ٦١ • الهيئة التعليمية والإدارية: ٤٨\n\nمدة التمرين: ${A(Math.floor(s/60))} دقيقة\nالردود المكتملة: ${A(full)} من ${A(INJ.length*FL.length)}\n\n${lines}\n\nنقاط التحسين:\n١. \n٢. \n٣. \n\nمنسقة الأمن والسلامة: حصة آل طالب\nمديرة المدرسة: بدرية البوقان`;
+ addRep({title:'التقرير الختامي للمنسقة',date:today(),text});
+ $('aout').innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><b>التقرير الختامي (حُفظ في «تقاريري»)</b><button class="p" id="aoc">نسخ التقرير</button></div><pre class="out">${esc(text)}</pre></div>`;
+ $('aoc').onclick=e=>copy(text,e.target)};
+
+/* roles */
+let NM=ld('s115-names',{});
+$('rg').innerHTML=FL.map(f=>`<div class="card"><h3>${f.n}</h3><label><span class="muted">مسؤولة الدور</span><input data-nm="${f.k}" placeholder="اكتبي الاسم" value="${esc(NM[f.k]||'')}"></label>
+<p style="margin:10px 0 0"><b>تفاصيل المكان</b><span class="ex">مثال</span></p><dl class="kv"><dt>يضم</dt><dd>${f.s}</dd><dt>العدد</dt><dd>${f.c}</dd><dt>مسار الإخلاء</dt><dd>${f.st}</dd><dt>في التجمع</dt><dd>${f.sp}</dd></dl>
+<b>المهام</b><ul>${f.d.map(d=>`<li>${d}</li>`).join('')}</ul></div>`).join('');
+$('rg').addEventListener('input',e=>{const k=e.target.dataset.nm;if(k){NM[k]=e.target.value;sv('s115-names',NM)}});
+
+/* equipment */
+const EQ=['كشافات يدوية لكل فصل مع بطاريات احتياط','صفارة ومكبر صوت يدوي (بديل الإنذار)','كشوف حضور ورقية محدّثة لكل فصل','حقيبة إسعافات أولية مكتملة','سترات عاكسة لمسؤولات الأدوار','لوحات «مخرج» مضيئة تعمل بالبطارية','طفايات ثاني أكسيد الكربون قرب غرفة الكهرباء','مفاتيح المخارج والبوابة مع المناوبة','رقم الشركة المشغلة للمصعد مكتوب عند الإدارة','لافتة نقطة التجمع وتقسيم الصفوف (أ، ب، ج)','كشف استلام أولياء الأمور بخانة توقيع','قائمة الطالبات اللاتي يحتجن مساعدة في الإخلاء'];
+let EQS=ld('s115-eq',{});
+$('eq').innerHTML=EQ.map((t,i)=>`<label><input type="checkbox" data-eq="${i}" ${EQS[i]?'checked':''}>${t}</label>`).join('');
+$('eq').addEventListener('change',e=>{EQS[e.target.dataset.eq]=e.target.checked;sv('s115-eq',EQS)});
+
+
+drawTr();drawAd();run();route();
+}
+</script>
+</body>
+</html>
