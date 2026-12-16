@@ -87,8 +87,28 @@ nav a[aria-current=page]{background:var(--g);color:#fff}nav a[aria-current=page]
 <h2>بيانات المدرسة</h2>
 <div class="kpi"><div><b>٤١٩</b><span>طالبة</span></div><div><b>٦١</b><span>طالبة من التربية الخاصة</span></div><div><b>٤٨</b><span>موظفة</span></div></div>
 <p class="exnote"><b>تفاصيل المكان أمثلة:</b> أسماء الفصول والدرج والمخارج والغرف وتوزيع الطالبات على الأدوار أمثلة توضيحية، وتُعدَّل على خطة الإخلاء المعتمدة في المدرسة.</p>
-<h2>خطوات التمرين</h2>
+<div class="row sb" style="margin-bottom:10px"><h2 style="margin:0">خطوات التمرين</h2><button class="p" data-go="help">دليل الاستخدام</button></div>
 <div class="steps" id="steps"></div>
+</section>
+
+<!-- دليل الاستخدام -->
+<style>
+.gd-list{display:grid;gap:18px}
+.gd{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.gd img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+.gd .imgs{display:grid;gap:10px}
+.gd h3{margin:0 0 2px}.gd .who{display:inline-block;background:var(--soft);color:var(--g);border-radius:999px;padding:0 12px;font-size:14px;font-weight:700;margin-bottom:10px}
+.gd ol{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px}
+.gd li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}
+.gd li b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#e0352b;color:#fff;font-size:15px}
+.gd .sep{border-top:1px dashed var(--line);margin:10px 0}
+@media(max-width:640px){.gd{grid-template-columns:minmax(0,1fr)}.gd .imgs{max-width:340px}}
+</style>
+<section id="v-help" class="view w" hidden>
+<div class="step">دليل الاستخدام</div><h2>كيف أستخدم الموقع؟</h2>
+<p class="lead">كل خطوة معها صورة من الموقع. الأرقام الحمراء على الصورة هي نفس أرقام الشرح جنبها.</p>
+<div class="gd-list"><div class="gd"><div class="imgs"><img src="guide/g1.jpg" alt="صورة من صفحة الصفحة الرئيسية وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>الصفحة الرئيسية</h3><span class="who">الجميع</span><ol><li><b>١</b><span>شريط الخطوات: اضغطي أي خطوة للانتقال لها مباشرة.</span></li><li><b>٢</b><span>ملخص التمرين: ٣ أدوار و٥ مستجدات ونحو ٢٥ دقيقة.</span></li></ol></div></div><div class="gd"><div class="imgs"><img src="guide/g2.jpg" alt="صورة من صفحة ١ • شرائح العرض وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>١ • شرائح العرض</h3><span class="who">الجميع</span><ol><li><b>١</b><span>«التالية» للانتقال بين الشرائح، أو اسحبي بإصبعك.</span></li><li><b>٢</b><span>«ملء الشاشة» لعرضها في الاجتماع.</span></li></ol><button class="p" data-go="video">افتحي الخطوة</button></div></div><div class="gd"><div class="imgs"><img src="guide/g3.jpg" alt="صورة من صفحة ٢ • السيناريو وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>٢ • السيناريو</h3><span class="who">الجميع</span><ol><li><b>١</b><span>«نسخ القصة للواتساب»، ثم الصقيها في مجموعة التمرين.</span></li></ol><button class="p" data-go="scenario">افتحي الخطوة</button></div></div><div class="gd"><div class="imgs"><img src="guide/g4.jpg" alt="صورة من صفحة ٣ • الأدوار الثلاثة وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>٣ • الأدوار الثلاثة</h3><span class="who">المنسقة</span><ol><li><b>١</b><span>اكتبي اسم مسؤولة الدور هنا، ويُحفظ تلقائياً. وتحتها تفاصيل المكان والمهام.</span></li></ol><button class="p" data-go="roles">افتحي الخطوة</button></div></div><div class="gd"><div class="imgs"><img src="guide/g5.jpg" alt="صورة من صفحة ٤ • التدريب الفردي وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>٤ • التدريب الفردي</h3><span class="who">مسؤولات الأدوار</span><ol><li><b>١</b><span>اكتبي قرارك وخطواتك بالترتيب.</span></li><li><b>٢</b><span>«اعرضي نموذج الإجابة»، ثم قيّمي نفسك واضغطي «المستجد التالي».</span></li></ol><button class="p" data-go="train">افتحي الخطوة</button></div></div><div class="gd"><div class="imgs"><img src="guide/g6.jpg" alt="صورة من صفحة ٥ • لقاء واتساب وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>٥ • لقاء واتساب</h3><span class="who">المنسقة</span><ol><li><b>١</b><span>«نسخ» لكل رسالة بالترتيب، والصقيها في المجموعة.</span></li></ol><button class="p" data-go="whatsapp">افتحي الخطوة</button></div></div><div class="gd"><div class="imgs"><img src="guide/g7.jpg" alt="صورة من صفحة ٦ • لوحة المنسقة وعليها أرقام توضيحية" loading="lazy" width="780"><img src="guide/g7b.jpg" alt="صورة من صفحة ٦ • لوحة المنسقة وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>٦ • لوحة المنسقة</h3><span class="who">المنسقة</span><ol><li><b>١</b><span>«ابدئي الوقت» مع رسالة الافتتاح.</span></li><li><b>٢</b><span>سجّلي رد كل دور: لم يرد، أو جزئي، أو مكتمل.</span></li></ol><div class="sep"></div><ol><li><b>١</b><span>اكتبي ملاحظتك على المستجد.</span></li><li><b>٢</b><span>في النهاية: «إصدار التقرير الختامي».</span></li></ol><button class="p" data-go="admin">افتحي الخطوة</button></div></div><div class="gd"><div class="imgs"><img src="guide/g8.jpg" alt="صورة من صفحة ٧ • التجهيزات والمخطط وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>٧ • التجهيزات والمخطط</h3><span class="who">المنسقة</span><ol><li><b>١</b><span>أشّري على كل تجهيز متوفر قبل يوم التمرين.</span></li></ol><button class="p" data-go="plan">افتحي الخطوة</button></div></div><div class="gd"><div class="imgs"><img src="guide/g9.jpg" alt="صورة من صفحة ٨ • التقارير وعليها أرقام توضيحية" loading="lazy" width="780"></div><div><h3>٨ • التقارير</h3><span class="who">الجميع</span><ol><li><b>١</b><span>«نسخ»، ثم أرسلي التقرير للمديرة.</span></li></ol><button class="p" data-go="reports">افتحي الخطوة</button></div></div></div>
+<div class="next"><button data-go="home">الرئيسية</button><button class="p" data-go="video">ابدئي من الخطوة ١</button></div>
 </section>
 
 <!-- ١ العرض -->
@@ -324,8 +344,8 @@ const ST=[
 ['admin','لوحة المنسقة','متابعة الردود والتقرير الختامي','المنسقة'],
 ['plan','التجهيزات والمخطط','قائمة التجهيزات وأرقام الطوارئ','المنسقة'],
 ['reports','التقارير','نسخ التقارير وإرسالها','الجميع']];
-const views=['home',...ST.map(s=>s[0])];
-$('nav').innerHTML='<a href="#home">الرئيسية</a>'+ST.map((s,i)=>`<a href="#${s[0]}"><b>${A(i+1)}</b>${s[1]}</a>`).join('');
+const views=['home','help',...ST.map(s=>s[0])];
+$('nav').innerHTML='<a href="#home">الرئيسية</a><a href="#help">الدليل</a>'+ST.map((s,i)=>`<a href="#${s[0]}"><b>${A(i+1)}</b>${s[1]}</a>`).join('');
 $('steps').innerHTML=ST.map((s,i)=>`<a href="#${s[0]}"><b>${A(i+1)}</b><div><strong>${s[1]}</strong><span>${s[2]}</span></div><em>${s[3]}</em></a>`).join('');
 document.querySelectorAll('.next').forEach(el=>{const i=ST.findIndex(s=>s[0]==el.dataset.n);const pv=i>0?ST[i-1]:null,nx=ST[i+1];
  el.innerHTML=(pv?`<button data-go="${pv[0]}">السابق: ${pv[1]}</button>`:'<button data-go="home">الرئيسية</button>')+(nx?`<button class="p" data-go="${nx[0]}">التالي: ${nx[1]}</button>`:'<button class="p" data-go="home">العودة للرئيسية</button>')});
